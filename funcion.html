@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambiar Fondo de Imagen</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 0 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body id="body">
+
+<button onclick="cambiarFondo('blue')">Cambiar Fondo 1</button>
+<button onclick="cambiarFondo2('red')">Cambiar Fondo 2</button>
+
+<script>
+
+    function cambiarFondo(urlImagen) {
+
+        document.body.style.backgroundImage ='url(tienda.jpeg)'
+        //document.body.style.backgroundColor = urlImagen;
+    }
+    function cambiarFondo2(urlImagen) {
+
+document.body.style.backgroundImage ='url(victoria.jpeg)'
+//document.body.style.backgroundColor = urlImagen;
+}
+
+</script>
+
+</body>
+</html>
